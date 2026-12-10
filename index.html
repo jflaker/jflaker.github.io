@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeffrey Flaker | jflaker.github.io</title>
+  <meta name="description" content="Home of Jeffrey Flaker, Senior IT Support Engineer in Northwest Arkansas: web resume, in-browser tools (cron, systemd timers, Secret Santa), tech notes, homelab, and what's coming next.">
+  <meta name="author" content="Jeffrey Flaker">
+  <meta name="theme-color" content="#0b1220">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://jflaker.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="jflaker.github.io">
+  <meta property="og:title" content="Jeffrey Flaker | Senior IT Support Engineer">
+  <meta property="og:description" content="Web resume, in-browser tools, tech notes and a homelab, from a Northwest Arkansas IT pro in IT since 1990.">
+  <meta property="og:url" content="https://jflaker.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Jeffrey Flaker | Senior IT Support Engineer">
+  <meta name="twitter:description" content="Web resume, in-browser tools, tech notes and a homelab, from a Northwest Arkansas IT pro in IT since 1990.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/resume/fonts/inter.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/resume/fonts/geist-mono.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Jeffrey Flaker, back to top">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span class="brand-name">jflaker</span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#resume">Resume</a>
+        <a href="#tools">Tools</a>
+        <a href="#notes">Notes</a>
+        <a href="#homelab">Homelab</a>
+        <a href="#guides">Guides</a>
+        <a href="#msp">MSP</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="btn btn-ghost theme-toggle" id="theme-toggle" aria-label="Switch theme">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Fayetteville, Arkansas &middot; Northwest Arkansas</p>
+          <h1 id="hero-name">Jeffrey Flaker</h1>
+          <p class="role">Senior IT Support Engineer</p>
+          <p class="lede">Desktop and endpoint support, SCCM, Active Directory, Microsoft 365, ServiceNow and PowerShell, with deep IBM i / RPG roots. In IT since 1990. This page is the front door: my resume, a few small tools that run right in your browser, notes from the job, and what I'm building next.</p>
+          <p class="open"><span class="dot" aria-hidden="true"></span> Open to NWA on-site / hybrid and US remote roles</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://jflaker.github.io/resume/">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6"/></svg>
+              <span>View my resume</span>
+            </a>
+            <a class="btn btn-ghost" href="#tools">Try the tools</a>
+            <a class="btn btn-ghost" href="https://github.com/jflaker">GitHub</a>
+          </div>
+        </div>
+
+        <div class="term" role="img" aria-label="Decorative terminal: whoami prints Jeffrey Flaker; uptime shows in IT since 1990; ls lists the sections of this page.">
+          <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span><b>jflaker@nwa: ~</b></div>
+          <div class="term-body" aria-hidden="true">
+            <p><span class="p">jflaker@nwa:~$</span> whoami</p>
+            <p class="o">Jeffrey Flaker, Senior IT Support Engineer</p>
+            <p><span class="p">jflaker@nwa:~$</span> uptime</p>
+            <p class="o">IT since 1990: <span data-years>36</span> years, no reboots</p>
+            <p><span class="p">jflaker@nwa:~$</span> ls ~/site</p>
+            <p class="o">resume/ &nbsp;tools/ &nbsp;notes/ &nbsp;homelab/ &nbsp;guides/ &nbsp;msp/</p>
+            <p><span class="p">jflaker@nwa:~$</span> <span class="cursor">_</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- ================= RESUME ================= -->
+      <section class="section" id="resume" aria-labelledby="resume-h">
+        <h2 id="resume-h"><span class="h-num">01</span> Resume</h2>
+        <div class="card resume-card">
+          <p>IT support professional with 30+ years across enterprise help desk operations, desktop and endpoint support, Windows Server and network administration, and large-scale hardware deployments. Repeatedly trusted as the sole or primary IT resource, owning infrastructure, end-user support, and development at the same time.</p>
+          <ul class="stats" aria-label="Resume highlights">
+            <li><strong>30+</strong><span>years in IT</span></li>
+            <li><strong>3,800+</strong><span>systems in a clinical software rollout</span></li>
+            <li><strong>1,500+</strong><span>network printers deployed</span></li>
+            <li><strong>730+</strong><span>new systems deployed</span></li>
+            <li><strong>585+</strong><span>retail stores supported</span></li>
+          </ul>
+          <p class="chips" aria-label="Core skills"><span>SCCM</span><span>Active Directory</span><span>Microsoft 365</span><span>ServiceNow</span><span>PowerShell</span><span>Python</span><span>SQL</span><span>IBM i / RPG</span></p>
+          <p class="card-cta"><a class="btn btn-primary" href="https://jflaker.github.io/resume/">Open the full web resume</a> <span class="muted">Use <em>Download PDF</em> on that page for a printable copy.</span></p>
+        </div>
+      </section>
+
+      <!-- ================= TOOLS ================= -->
+      <section class="section" id="tools" aria-labelledby="tools-h">
+        <h2 id="tools-h"><span class="h-num">02</span> Tools</h2>
+        <p class="sec-lede">Three small tools that run entirely in your browser. No account, no tracking, nothing is sent anywhere or stored. Adapted from the standalone versions in my <a href="https://github.com/jflaker/WorkStuff">WorkStuff</a> repo.</p>
+
+        <!-- Cron -->
+        <article class="card tool" aria-labelledby="cron-h">
+          <h3 id="cron-h">Crontab expression builder</h3>
+          <p class="muted">Pick a preset or type the five fields. You get the cron line, a plain-English reading, and a one-line install command that skips duplicates.</p>
+          <div class="grid2">
+            <div>
+              <label for="c-preset">Preset</label>
+              <select id="c-preset">
+                <option value="">Custom</option>
+                <option value="* * * * *">Every minute</option>
+                <option value="*/5 * * * *">Every 5 minutes</option>
+                <option value="0 * * * *">Every hour</option>
+                <option value="0 9 * * *" selected>Every day at 9:00 AM</option>
+                <option value="0 9 * * 1-5">Weekdays at 9:00 AM</option>
+                <option value="0 0 * * 0">Sundays at midnight</option>
+                <option value="0 0 1 * *">1st of the month at midnight</option>
+                <option value="@reboot">At reboot</option>
+              </select>
+              <div class="fields5">
+                <div><label for="c-min">Minute</label><input id="c-min" value="0" spellcheck="false" autocomplete="off"></div>
+                <div><label for="c-hr">Hour</label><input id="c-hr" value="9" spellcheck="false" autocomplete="off"></div>
+                <div><label for="c-dom">Day of month</label><input id="c-dom" value="*" spellcheck="false" autocomplete="off"></div>
+                <div><label for="c-mon">Month</label><input id="c-mon" value="*" spellcheck="false" autocomplete="off"></div>
+                <div><label for="c-dow">Day of week</label><input id="c-dow" value="*" spellcheck="false" autocomplete="off"></div>
+              </div>
+              <p class="hint">Lists (1,15), ranges (1-5), steps (*/10) and names (MON, JAN) work. Sunday is 0 or 7.</p>
+            </div>
+            <div>
+              <label for="c-cmd">Command to run</label>
+              <input id="c-cmd" value="/home/user/backup.sh" spellcheck="false" autocomplete="off">
+              <label for="c-log">Log file (optional)</label>
+              <input id="c-log" placeholder="/tmp/myjob.log" spellcheck="false" autocomplete="off">
+              <p class="result" id="c-human" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="out-head"><span>Cron line</span><button type="button" class="btn btn-ghost btn-sm" data-copy="c-line">Copy</button></div>
+          <pre id="c-line" tabindex="0"></pre>
+          <div class="out-head"><span>Install (adds it only if it isn't already there)</span><button type="button" class="btn btn-ghost btn-sm" data-copy="c-install">Copy</button></div>
+          <pre id="c-install" tabindex="0"></pre>
+          <div class="out-head"><span>Remove it later</span><button type="button" class="btn btn-ghost btn-sm" data-copy="c-remove">Copy</button></div>
+          <pre id="c-remove" tabindex="0"></pre>
+        </article>
+
+        <!-- systemd -->
+        <article class="card tool" aria-labelledby="sd-h">
+          <h3 id="sd-h">systemd timer builder</h3>
+          <p class="muted">Generates a matching <code>.service</code> and <code>.timer</code> pair with an <code>OnCalendar</code> schedule, plus the commands to enable it. The modern, loggable alternative to cron.</p>
+          <div class="grid2">
+            <div>
+              <label for="s-name">Unit name (no suffix)</label>
+              <input id="s-name" value="nightly-backup" spellcheck="false" autocomplete="off">
+              <label for="s-desc">Description</label>
+              <input id="s-desc" value="Nightly backup" autocomplete="off">
+              <label for="s-cmd">Command (absolute path)</label>
+              <input id="s-cmd" value="/usr/local/bin/backup.sh" spellcheck="false" autocomplete="off">
+            </div>
+            <div>
+              <label for="s-kind">Schedule</label>
+              <select id="s-kind">
+                <option value="hourly">Hourly</option>
+                <option value="daily" selected>Daily</option>
+                <option value="weekly">Weekly</option>
+                <option value="monthly">Monthly (1st)</option>
+                <option value="every">Every N minutes</option>
+                <option value="custom">Custom OnCalendar</option>
+              </select>
+              <div id="s-row-time"><label for="s-time">Time (24-hour)</label><input id="s-time" type="time" value="02:30"></div>
+              <div id="s-row-weekday" hidden><label for="s-weekday">Day</label>
+                <select id="s-weekday"><option>Mon</option><option>Tue</option><option>Wed</option><option>Thu</option><option>Fri</option><option>Sat</option><option>Sun</option></select></div>
+              <div id="s-row-every" hidden><label for="s-every">Every how many minutes</label><input id="s-every" type="number" min="1" value="15"></div>
+              <div id="s-row-custom" hidden><label for="s-custom">OnCalendar expression</label><input id="s-custom" value="Mon..Fri *-*-* 18:00:00" spellcheck="false" autocomplete="off"></div>
+              <div id="s-row-persist" class="chk"><input type="checkbox" id="s-persist" checked><label for="s-persist">Persistent=true (catch up once if the machine was off)</label></div>
+              <label for="s-rnd">RandomizedDelaySec (optional)</label>
+              <input id="s-rnd" type="number" min="0" placeholder="blank = none">
+            </div>
+          </div>
+          <p class="result" id="s-msg" role="status" aria-live="polite"></p>
+          <div class="out-head"><span id="s-service-h">name.service</span><button type="button" class="btn btn-ghost btn-sm" data-copy="s-service">Copy</button></div>
+          <pre id="s-service" tabindex="0"></pre>
+          <div class="out-head"><span id="s-timer-h">name.timer</span><button type="button" class="btn btn-ghost btn-sm" data-copy="s-timer">Copy</button></div>
+          <pre id="s-timer" tabindex="0"></pre>
+          <div class="out-head"><span>Install and check</span><button type="button" class="btn btn-ghost btn-sm" data-copy="s-install">Copy</button></div>
+          <pre id="s-install" tabindex="0"></pre>
+        </article>
+
+        <!-- Secret Santa -->
+        <article class="card tool" aria-labelledby="ss-h">
+          <h3 id="ss-h">Secret Santa name drawer</h3>
+          <p class="muted">Enter names, one per line or separated by commas. Everyone draws exactly one person, and nobody draws themselves. The shuffle uses your browser's secure random generator; names never leave this page.</p>
+          <label for="x-names">Names (at least 3)</label>
+          <textarea id="x-names" rows="6" placeholder="Alex&#10;Blake&#10;Casey&#10;Drew" spellcheck="false"></textarea>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="x-draw">Draw names</button>
+            <button type="button" class="btn btn-ghost" id="x-clear">Clear</button>
+          </div>
+          <p class="result" id="x-msg" role="status" aria-live="polite"></p>
+          <div id="x-out" hidden>
+            <div class="btn-row">
+              <button type="button" class="btn btn-ghost btn-sm" id="x-reveal">Reveal all</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="x-hide">Hide all</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="x-copy">Copy list</button>
+            </div>
+            <ul class="santa" id="x-list"></ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- ================= NOTES ================= -->
+      <section class="section" id="notes" aria-labelledby="notes-h">
+        <h2 id="notes-h"><span class="h-num">03</span> Tech notes</h2>
+        <p class="sec-lede">Short, generic how-tos from the desk. Read before you run: test on one machine first, and swap in your own names.</p>
+        <div class="notes-grid">
+          <article class="card note" aria-labelledby="n1-h">
+            <h3 id="n1-h">PowerShell: first look at a sick endpoint</h3>
+            <p class="muted">Five quick checks before you start guessing.</p>
+            <div class="out-head"><span>PowerShell</span><button type="button" class="btn btn-ghost btn-sm" data-copy="n1">Copy</button></div>
+<pre id="n1" tabindex="0"># Last boot and OS
+Get-CimInstance Win32_OperatingSystem | Select-Object CSName, Caption, LastBootUpTime
+# Free space per drive (GB)
+Get-PSDrive -PSProvider FileSystem | Select-Object Name, @{n='FreeGB';e={[math]::Round($_.Free/1GB,1)}}
+# Errors and criticals in the System log, last 24 hours
+Get-WinEvent -FilterHashtable @{LogName='System'; Level=1,2; StartTime=(Get-Date).AddHours(-24)} -MaxEvents 25 |
+  Select-Object TimeCreated, Id, ProviderName
+# Automatic services that are not running
+Get-Service | Where-Object { $_.StartType -eq 'Automatic' -and $_.Status -ne 'Running' }
+# Recent patches
+Get-HotFix | Sort-Object InstalledOn -Descending | Select-Object -First 5</pre>
+            <p class="hint">A machine that has not rebooted in weeks and is nearly out of disk space explains a surprising number of tickets.</p>
+          </article>
+
+          <article class="card note" aria-labelledby="n2-h">
+            <h3 id="n2-h">SCCM client repair basics</h3>
+            <p class="muted">Work from least to most invasive.</p>
+            <ol class="steps">
+              <li>Confirm the <code>SMS Agent Host</code> service (<code>CcmExec</code>) is running and the machine can reach its management point.</li>
+              <li>Read the logs in <code>C:\Windows\CCM\Logs</code>: <code>ClientIDManagerStartup.log</code>, <code>PolicyAgent.log</code>, <code>CcmMessaging.log</code>, <code>LocationServices.log</code>, plus <code>UpdatesDeployment.log</code> and <code>WUAHandler.log</code> for patching.</li>
+              <li>Kick the policy and update cycles (below), then watch the logs.</li>
+              <li>Still broken? Uninstall with <code>ccmsetup.exe /uninstall</code> and reinstall from your site's client source.</li>
+            </ol>
+            <div class="out-head"><span>PowerShell, run as admin</span><button type="button" class="btn btn-ghost btn-sm" data-copy="n2">Copy</button></div>
+<pre id="n2" tabindex="0"># Machine Policy Retrieval, then Software Updates Scan
+'{00000000-0000-0000-0000-000000000021}','{00000000-0000-0000-0000-000000000113}' | ForEach-Object {
+  Invoke-CimMethod -Namespace root\ccm -ClassName SMS_Client -MethodName TriggerSchedule -Arguments @{ sScheduleID = $_ }
+}</pre>
+          </article>
+
+          <article class="card note" aria-labelledby="n3-h">
+            <h3 id="n3-h">IBM i: WRKACTJOB basics</h3>
+            <p class="muted">The "what is this box doing right now" screen.</p>
+            <div class="out-head"><span>5250 command line</span><button type="button" class="btn btn-ghost btn-sm" data-copy="n3">Copy</button></div>
+<pre id="n3" tabindex="0">WRKACTJOB SEQ(*CPU)    /* busiest jobs first */
+WRKACTJOB SBS(QINTER)  /* just one subsystem */</pre>
+            <ul class="steps">
+              <li><kbd>F5</kbd> refreshes, <kbd>F11</kbd> flips between views, <kbd>F3</kbd> exits.</li>
+              <li>Option <kbd>5</kbd> works with a job; from there option <kbd>10</kbd> shows its job log.</li>
+              <li>Status <code>MSGW</code> means the job is waiting on a message. Option <kbd>7</kbd> displays it so you can answer.</li>
+              <li><code>WRKSYSSTS</code> shows overall CPU and auxiliary storage use. Check it when everything feels slow.</li>
+              <li>Option <kbd>4</kbd> ends a job. Be certain whose job it is first.</li>
+            </ul>
+          </article>
+
+          <article class="card note" aria-labelledby="n4-h">
+            <h3 id="n4-h">Account locked out? Group Policy not applying?</h3>
+            <p class="muted">Two Active Directory staples. Needs the RSAT ActiveDirectory module.</p>
+            <div class="out-head"><span>PowerShell</span><button type="button" class="btn btn-ghost btn-sm" data-copy="n4">Copy</button></div>
+<pre id="n4" tabindex="0"># Who is locked out right now?
+Search-ADAccount -LockedOut | Select-Object Name, SamAccountName, LastLogonDate
+# One account's state
+Get-ADUser jdoe -Properties LockedOut, Enabled, PasswordLastSet, LastLogonDate |
+  Select-Object Name, Enabled, LockedOut, PasswordLastSet, LastLogonDate
+# Unlock it (after you have verified the caller's identity)
+Unlock-ADAccount -Identity jdoe
+
+# On the client: what policies actually applied?
+gpupdate /force
+gpresult /r</pre>
+            <p class="hint">Replace <code>jdoe</code> with the account name. Most repeat lockouts are a stale saved password on a phone, mapped drive or service.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= HOMELAB ================= -->
+      <section class="section" id="homelab" aria-labelledby="homelab-h">
+        <h2 id="homelab-h"><span class="h-num">04</span> Homelab</h2>
+        <div class="card">
+          <p>A small, deliberately boring network where I practice what I'd run for a client, and break things on purpose so I understand them.</p>
+          <ul class="bullets">
+            <li><strong>Network:</strong> a small-business router managed through the Omada controller, with a scheduled monthly maintenance reboot so it stays healthy without me remembering.</li>
+            <li><strong>Desktop:</strong> Windows with PowerShell 7 as the default shell, and scripts for the chores I'd otherwise repeat.</li>
+            <li><strong>Linux:</strong> tinkering with cron and systemd timers (see the tools above), shell scripting and general poking around.</li>
+            <li><strong>Habit:</strong> write it down, script it, test the restore.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= GUIDES ================= -->
+      <section class="section" id="guides" aria-labelledby="guides-h">
+        <h2 id="guides-h"><span class="h-num">05</span> Digital guides <span class="badge">Coming soon</span></h2>
+        <p class="sec-lede">Four practical reference guides are in the works. Nothing to download yet.</p>
+        <div class="tiles">
+          <div class="card tile"><h3>Linux reference</h3><p class="muted">Everyday commands, files, permissions and services in one place.</p></div>
+          <div class="card tile"><h3>PowerShell reference</h3><p class="muted">Cmdlets and patterns for admin and support work.</p></div>
+          <div class="card tile"><h3>Command Prompt reference</h3><p class="muted">The classic Windows commands that still earn their keep.</p></div>
+          <div class="card tile"><h3>EMS Medical Packet</h3><p class="muted">A ready-to-use medical information packet.</p></div>
+        </div>
+      </section>
+
+      <!-- ================= MSP ================= -->
+      <section class="section" id="msp" aria-labelledby="msp-h">
+        <h2 id="msp-h"><span class="h-num">06</span> Managed IT for Northwest Arkansas <span class="badge">Coming soon</span></h2>
+        <div class="card">
+          <p>I'm planning a managed IT services practice for small businesses in Northwest Arkansas: predictable, hands-on IT without the enterprise overhead.</p>
+          <ul class="bullets">
+            <li><strong>Managed endpoints:</strong> patching, deployment, monitoring and replacement planning.</li>
+            <li><strong>Microsoft 365:</strong> mail, identity, security basics and licensing that fits.</li>
+            <li><strong>Network and VLAN design:</strong> segmented, documented and sensibly secured.</li>
+            <li><strong>Help desk:</strong> a real person who answers and writes down what they did.</li>
+          </ul>
+          <p class="muted">Details are still being worked out. If you'd like to hear when it's ready, say hello below.</p>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="section" id="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h"><span class="h-num">07</span> Contact &amp; links</h2>
+        <ul class="links">
+          <li><a class="btn btn-primary" href="https://jflaker.github.io/resume/">Web resume</a></li>
+          <li><a class="btn btn-ghost" href="https://github.com/jflaker">github.com/jflaker</a></li>
+          <li><a class="btn btn-ghost" href="mailto:jflaker@gmail.com">jflaker@gmail.com</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Jeffrey Flaker</strong> &middot; Senior IT Support Engineer &middot; Fayetteville, Arkansas</p>
+      <p class="muted">No trackers, no cookies, no outside requests. <span class="prompt-line">jflaker@nwa:~$ <span class="cursor">_</span></span></p>
+    </div>
+  </footer>
+
+  <script src="tools.js"></script>
+  <script src="hub.js"></script>
+</body>
+</html>
